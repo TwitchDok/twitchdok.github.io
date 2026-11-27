@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaming Shorts Auto — 개인정보처리방침 / Privacy Policy</title>
+<meta name="description" content="Gaming Shorts Auto(개인용 유튜브 쇼츠 업로드 자동화 도구)의 개인정보처리방침 및 Privacy Policy">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif;
+         max-width: 820px; margin: 0 auto; padding: 32px 20px 72px; line-height: 1.7; color: #1b1b1f; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6ea; background: #131316; } a { color: #7ab8ff; } th, td { border-color: #3a3a42 !important; } code { background: #26262c; } }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; border-bottom: 1px solid #e3e3e8; padding-bottom: 6px; }
+  @media (prefers-color-scheme: dark) { h2 { border-color: #33333a; } }
+  .meta { color: #666; font-size: .92rem; margin-bottom: 28px; }
+  @media (prefers-color-scheme: dark) { .meta { color: #a0a0aa; } }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  code { background: #f1f1f4; padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+  .en { margin-top: 56px; padding-top: 8px; border-top: 1px solid #e3e3e8; }
+  @media (prefers-color-scheme: dark) { .en { border-color: #33333a; } }
+  footer { margin-top: 56px; font-size: .88rem; color: #777; }
+  @media (prefers-color-scheme: dark) { footer { color: #9a9aa4; } }
+</style>
+</head>
+<body>
+
+<h1>Gaming Shorts Auto — 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 11월 27일 · 최종 개정일: 2026년 11월 27일</p>
+
+<p>
+  <strong>Gaming Shorts Auto</strong>(이하 “본 도구”)는 운영자 본인의 유튜브 채널
+  <a href="https://www.youtube.com/@gemtoli" rel="noopener">겜토리</a>에 게임 쇼츠(Short) 영상을
+  자동으로 업로드하기 위해 만든 <strong>개인용 자동화 도구</strong>입니다. 본 도구는 일반에 공개되어
+  판매·배포되지 않으며, 운영자 본인의 계정과 저장소에서만 동작합니다.
+</p>
+<p>
+  본 개인정보처리방침은 본 도구가 Google 계정 및 YouTube API 서비스를 이용할 때 어떤 정보를
+  접근하고, 어떻게 보관·이용하며, 어떻게 파기하는지를 설명합니다.
+</p>
+
+<h2>1. 접근하는 정보와 이용 목적</h2>
+<ul>
+  <li><strong>Google 계정 인증 정보(OAuth 2.0)</strong>: 운영자 본인의 Google 계정
+    (<code>gemtoli022@gmail.com</code>)으로 OAuth 동의를 거쳐 발급받은 <em>액세스 토큰</em>과
+    <em>리프레시 토큰</em>입니다.</li>
+  <li><strong>요청하는 권한(스코프)</strong>: <code>https://www.googleapis.com/auth/youtube.upload</code> <strong>단 하나</strong>입니다.
+    이 권한은 동영상 업로드만 허용하며, 영상 조회·수정·삭제, 채널 정보, 구독자·시청 기록,
+    Gmail·Drive 등 다른 Google 서비스에는 접근하지 않습니다.</li>
+  <li><strong>이용 목적</strong>: 제작된 쇼츠 영상 파일과 제목·설명·태그를 운영자 본인의 채널에
+    업로드(예약 공개 포함)하는 것.</li>
+</ul>
+
+<h2>2. 보관 장소와 보관 기간</h2>
+<ul>
+  <li>토큰은 운영자 본인이 소유한 비공개 GitHub 저장소
+    (<code>TwitchDok/gaming-shorts-auto</code>)의 <strong>GitHub Actions Secrets</strong>에만
+    암호화되어 저장됩니다.</li>
+  <li>업로드 작업은 GitHub Actions의 일회성 실행 환경에서 수행되며, 실행이 끝나면 해당 환경은 폐기됩니다.
+    별도의 자체 서버·데이터베이스에 토큰이나 개인정보를 저장하지 않습니다.</li>
+  <li>토큰은 Google 계정에서 접근 권한을 철회하거나 GitHub Secret을 삭제하면 즉시 무효가 되며,
+    그 시점에 보관이 종료됩니다.</li>
+</ul>
+
+<h2>3. 제3자 제공 및 수집</h2>
+<ul>
+  <li>본 도구는 <strong>어떤 개인정보도 수집·판매·대여·제3자 제공하지 않습니다.</strong></li>
+  <li>광고, 분석(애널리틱스), 추적 도구를 사용하지 않습니다.</li>
+  <li>영상 업로드를 위해 YouTube Data API v3로 전송되는 것은 운영자 본인의 영상 파일과 메타데이터뿐이며,
+    이는 Google의
+    <a href="https://policies.google.com/privacy" rel="noopener">개인정보처리방침</a> 및
+    <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" rel="noopener">YouTube API 서비스 약관</a>에
+    따라 처리됩니다.</li>
+  <li>본 도구는 다른 사용자의 Google 계정 정보나 YouTube 데이터에 접근하지 않습니다.</li>
+</ul>
+
+<h2>4. Google API 서비스 사용자 데이터 정책(Limited Use)</h2>
+<p>
+  본 도구는 Google API 서비스에서 받은 정보를 <strong>제한적 사용(Limited Use) 요구사항</strong>에 따라
+  처리합니다. 즉, 해당 정보는 본 방침에 명시된 기능(운영자 본인 채널로의 영상 업로드)을 제공하는
+  목적으로만 사용하며, 광고 목적으로 사용하거나 제3자에게 이전하지 않습니다.
+  사람이 해당 데이터를 열람하는 것은 보안·법률 준수·본 도구의 오류 대응을 위해서만, 또는
+  운영자 본인이 요청한 경우에만 이루어집니다.
+</p>
+
+<h2>5. 이용자의 권리 및 접근 권한 철회</h2>
+<ul>
+  <li>언제든지 <a href="https://myaccount.google.com/permissions" rel="noopener">Google 계정 → 보안 → 서드 파티 앱 및 서비스</a>에서
+    본 도구의 접근 권한을 철회할 수 있습니다. 철회 즉시 발급된 토큰은 사용할 수 없게 됩니다.</li>
+  <li>본 도구는 운영자 1인의 개인 도구이므로, 별도의 이용자 계정·회원 가입·개인정보 열람 요청 절차를 두지 않습니다.</li>
+</ul>
+
+<h2>6. 아동의 개인정보</h2>
+<p>본 도구는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p>
+
+<h2>7. 방침의 변경</h2>
+<p>
+  본 방침이 변경되는 경우 이 페이지에 개정 내용과 시행일을 게시합니다. 중요한 변경이 있는 경우
+  페이지 상단의 최종 개정일을 갱신합니다.
+</p>
+
+<h2>8. 문의처</h2>
+<p>
+  본 도구 및 본 개인정보처리방침에 관한 문의:<br>
+  이메일: <a href="mailto:twitchdok@gmail.com">twitchdok@gmail.com</a>
+</p>
+
+<div class="en">
+  <h2>Privacy Policy (English)</h2>
+  <p><strong>Gaming Shorts Auto</strong> is a personal automation tool that uploads short-form gaming videos to the
+    operator’s own YouTube channel (“겜토리”). It is a single-user tool and is not distributed or offered to the public.</p>
+  <ul>
+    <li><strong>Data accessed:</strong> OAuth 2.0 access and refresh tokens for the operator’s own Google account
+      (<code>gemtoli022@gmail.com</code>), with the single scope
+      <code>https://www.googleapis.com/auth/youtube.upload</code>. No other Google service or user data is accessed.</li>
+    <li><strong>Purpose:</strong> uploading the operator’s own video files and metadata to the operator’s own channel
+      (including scheduled publishing).</li>
+    <li><strong>Storage:</strong> tokens are stored only as encrypted GitHub Actions Secrets in the operator’s private
+      repository (<code>TwitchDok/gaming-shorts-auto</code>). No server or database retains them. Tokens become invalid
+      when access is revoked in the Google Account or the secret is deleted.</li>
+    <li><strong>Sharing:</strong> no personal data is collected, sold, rented, or shared with third parties. No ads,
+      analytics, or tracking are used.</li>
+    <li><strong>Limited Use:</strong> information received from Google APIs is used only to provide the feature described
+      above, in compliance with the Google API Services User Data Policy, including the Limited Use requirements.</li>
+    <li><strong>Revoking access:</strong> at any time at
+      <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account → Security → Third-party apps &amp; services</a>.</li>
+    <li><strong>Children:</strong> the tool is not directed to children and does not collect children’s data.</li>
+    <li><strong>Contact:</strong> <a href="mailto:twitchdok@gmail.com">twitchdok@gmail.com</a></li>
+  </ul>
+  <p class="meta">Effective date: November 27, 2026 · Last updated: November 27, 2026</p>
+</div>
+
+<footer>
+  © 2026 Gaming Shorts Auto · <a href="./">홈으로</a>
+</footer>
+
+</body>
+</html>
